@@ -1,0 +1,2 @@
+# Panchangam
+Sri Telugu Panchangam
